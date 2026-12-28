@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-28T22:28:52.580Z",
+  "items": {
+    "math:1005": {
+      "kind": "math",
+      "id": "1005",
+      "title": "What One Simulated Frame Costs: 30 Guided Steps, Two Passes Each, and a 4B-Parameter World Model in 4 and 8 Bits",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/1005",
+      "path": "math/1005-what-one-simulated-frame-costs-30-guided-steps-two-passes-each-and-a-4b-parameter-world-model-in-4-and-8-bits",
+      "first_solved_at": "2026-12-28T22:28:47.459Z",
+      "last_pushed_at": "2026-12-28T22:28:47.459Z"
+    }
+  }
+}
