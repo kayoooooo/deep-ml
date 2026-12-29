@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 2 problems · 0 labs · 1 math · 0 intuition
+**4** solved · 2 problems · 0 labs · 1 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [What One Simulated Frame Costs: 30 Guided Steps, Two Passes Each, and a 4B-Parameter World Model in 4 and 8 Bits](https://www.deep-ml.com/math-problems/1005) | easy | 2026-12-28 | [solution](math/1005-what-one-simulated-frame-costs-30-guided-steps-two-passes-each-and-a-4b-parameter-world-model-in-4-and-8-bits) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [At least one right](https://www.deep-ml.com/intuition/at-least-one-right) | easy | 2026-12-29 | [solution](intuition/at-least-one-right-at-least-one-right) |
 
 ---
 
